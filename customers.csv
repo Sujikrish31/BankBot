@@ -1,0 +1,4 @@
+﻿Name,Phone,Balance,Card,LoanAmount,Transactions
+Arun,9876543210,25000,Active,100000,UPI payment 500
+Priya,9876543211,40000,Blocked,50000,ATM withdrawal 2000
+Rahul,9876543212,15000,Active,0,Online payment 1000

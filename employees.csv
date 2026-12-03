@@ -1,0 +1,5 @@
+﻿Officer,Department,Day,Time,Available
+John,Loans,Monday,10 AM,Yes
+Mary,Cards,Tuesday,11 AM,Yes
+David,Accounts,Wednesday,2 PM,No
+Peter,Loans,Thursday,3 PM,Yes
